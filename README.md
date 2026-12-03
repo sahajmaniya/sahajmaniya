@@ -51,7 +51,7 @@
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahajmaniya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahajmaniya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" /> -->
   <img height="165" src="https://streak-stats.demolab.com?user=sahajmaniya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
